@@ -1,0 +1,1 @@
+@keyframes bounce-slow{0%,to{transform:translateY(0)}50%{transform:translateY(-10px)}}.animate-bounce-slow{animation:4s ease-in-out infinite bounce-slow}
